@@ -48,7 +48,7 @@ export function Donate() {
   }
 
   return (
-    <section className="rounded-2xl border border-stone-800 bg-stone-900 p-6">
+    <section id="donate" className="scroll-mt-6 rounded-2xl border border-stone-800 bg-stone-900 p-6">
       <h2 className="text-xl font-semibold">Fund the pool</h2>
       <p className="mt-1 text-sm text-stone-400">Donations go straight to the contract and pay out to funny people.</p>
       <form onSubmit={donate} className="mt-4 flex flex-col gap-3 sm:flex-row">
