@@ -195,7 +195,7 @@ Database:
 ```
 contracts/   Hardhat 3 project: JokeVault.sol, MockUSDC.sol, tests, deploy scripts
 backend/     Express API: POST /score, GET /health
-frontend/    Next.js 15 app: pool stats, joke submission + claim, donations
+frontend/    Next.js 15: landing page at /, app at /app (pool stats, joke submission + claim, donations)
 ```
 
 ---
@@ -222,7 +222,7 @@ The deploy script prints a `backend/.env` block and a `frontend/.env.local` bloc
 cd backend && npm run dev          # http://localhost:4000
 
 # 5. Run the frontend (terminal 3)
-cd frontend && npm run dev         # http://localhost:3000
+cd frontend && npm run dev         # landing http://localhost:3000, app /app
 ```
 
 In your wallet, add the Hardhat network (RPC `http://127.0.0.1:8545`, chain ID `31337`) and import one of the test accounts that `npm run node` prints. Those keys are public, so use them only locally.
