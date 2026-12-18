@@ -9,3 +9,7 @@ body {
   color: #f5f5f4;
   font-family: var(--font-sans), system-ui, sans-serif;
 }
+
+html {
+  scroll-behavior: smooth;
+}
